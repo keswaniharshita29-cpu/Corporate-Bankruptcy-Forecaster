@@ -6,4 +6,5 @@ Corporate Bankruptcy Forecaster is an AI-powered financial analytics dashboard t
 Technologies
 Python | Pandas | NumPy | Scikit-learn | Random Forest | SMOTE | SciPy | Joblib | Streamlit
 
-
+##License 
+This project is licensed under the [MIT License] (LICENSE).
